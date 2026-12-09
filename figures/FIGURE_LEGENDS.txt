@@ -1,0 +1,5 @@
+Figure 1. MIPS performance relative to acquisition
+A, Adjusted event-study coefficients and 95% confidence intervals relative to year −1. B, Weighted descriptive mean final scores at each event year. The reference year is set to zero in panel A. Panel B means reflect the surgeons observed in each year and are descriptive rather than adjusted estimates. Contributing surgeons and parent organizations are reported in Supplementary Table S2.
+
+Supplementary Figure S1. Cohort selection
+The same preacquisition operative spine requirement applied to neurosurgeons and orthopedic surgeons. Comparison eligibility was reassessed within each state/acquisition-year cohort.
