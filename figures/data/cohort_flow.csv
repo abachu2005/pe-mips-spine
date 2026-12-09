@@ -1,0 +1,14 @@
+key,count,unit,description
+spine_frame,6283,surgeons,Operative spine frame
+other_ownership_linked,572,surgeons,Excluded from comparison pool
+eligible_acquired,149,surgeons,Eligible acquired cohort
+eligible_acquired_parents,27,parent_organizations,Eligible acquired cohort
+comparison_pool,5562,surgeons,Before cohort-specific eligibility and MIPS score requirements
+acquired_not_contributing,22,surgeons,Without an analyzable MIPS window
+acquired_no_post,19,surgeons,No postacquisition score
+acquired_no_pre,3,surgeons,No preacquisition score
+comparison_not_contributing,3304,surgeons,Comparison pool less distinct analytic comparison surgeons
+analytic_acquired,127,surgeons,Primary acquired sample
+analytic_acquired_parents,24,parent_organizations,Primary acquired sample
+analytic_comparison,2258,distinct_surgeons,Primary comparison sample
+analytic_comparison_units,4098,surgeon_cohort_units,Primary comparison sample
